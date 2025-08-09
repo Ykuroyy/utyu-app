@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>キラキラ量子物理学クイズ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✨ キラキラ量子物理学クイズ ✨</h1>
+            <p class="subtitle">〜宇宙のフシギを楽しく学ぼう〜</p>
+        </div>
+
+        <div id="start-screen" class="screen active">
+            <div class="start-content">
+                <h2>ようこそ！</h2>
+                <p>量子物理学って聞くと難しそう...でも実はすごく面白い世界なんです！</p>
+                <p>身近なスマホやコンピュータにも使われている最新の科学を、一緒に楽しく学んでみましょう♪</p>
+                <button id="start-btn" class="btn-primary">クイズスタート！</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <div class="question-counter">
+                問題 <span id="current-question">1</span> / <span id="total-questions">10</span>
+            </div>
+            
+            <div class="quiz-content">
+                <h2 id="question-text" class="question"></h2>
+                <div id="answer-buttons" class="answer-grid"></div>
+            </div>
+            
+            <div id="explanation-box" class="explanation hidden">
+                <h3 id="result-text"></h3>
+                <p id="explanation-text"></p>
+                <button id="next-btn" class="btn-secondary">次の問題へ</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <div class="result-content">
+                <h2>クイズ終了！</h2>
+                <div class="score-display">
+                    <p class="score-text">あなたのスコア</p>
+                    <p class="score-number"><span id="final-score">0</span> / 10</p>
+                </div>
+                <p id="result-message" class="result-message"></p>
+                <button id="restart-btn" class="btn-primary">もう一度チャレンジ！</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
